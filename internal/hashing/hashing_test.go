@@ -232,9 +232,9 @@ func TestInputStats(t *testing.T) {
 
 // countingReader returns data in irregular chunks and counts Read calls.
 type chunkReader struct {
-	data   []byte
-	sizes  []int
-	i      int
+	data        []byte
+	sizes       []int
+	i           int
 	reads       int
 	err         error // returned together with the final chunk
 	withEOFData bool

@@ -160,11 +160,11 @@ func simplifyErr(err error) string {
 }
 
 type filter struct {
-	o                       ScanOptions
-	incG, excG              []string
-	incExt, excExt          map[string]bool
-	ckSuffixes              []string
-	ckNames                 map[string]bool
+	o              ScanOptions
+	incG, excG     []string
+	incExt, excExt map[string]bool
+	ckSuffixes     []string
+	ckNames        map[string]bool
 }
 
 func newFilter(o ScanOptions) *filter {
