@@ -1,6 +1,9 @@
 // Application entry point: loads backend info, wires the shared context and
 // mounts the shell.
 
+import "./styles/tokens.css";
+import "./styles/layout.css";
+import "./styles/components.css";
 import { api, enableNativeDrop, errorText, on, type Snapshot } from "./api";
 import { mountFeedback, toast } from "./components";
 import type { Ctx, ViewId } from "./context";
