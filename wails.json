@@ -1,0 +1,20 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "HashLab",
+  "outputfilename": "HashLab",
+  "frontend:install": "npm ci",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "Lee Garam",
+    "email": "agerio100@naver.com"
+  },
+  "info": {
+    "companyName": "HashLab",
+    "productName": "HashLab",
+    "productVersion": "1.0.0",
+    "copyright": "HashLab contributors",
+    "comments": "Offline cryptographic hash and integrity workbench"
+  }
+}
