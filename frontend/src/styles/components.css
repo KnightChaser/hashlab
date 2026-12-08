@@ -692,6 +692,7 @@ textarea:disabled {
 
 .axis,
 .gridline {
+  fill: none;
   stroke: var(--border);
   stroke-width: 1;
 }
@@ -712,6 +713,7 @@ textarea:disabled {
 }
 
 .ref-line {
+  fill: none;
   stroke: var(--run);
   stroke-width: 1.5;
   stroke-dasharray: 4 3;
@@ -722,6 +724,7 @@ textarea:disabled {
 }
 
 .range {
+  fill: none;
   stroke: var(--muted);
   stroke-width: 1.5;
 }
