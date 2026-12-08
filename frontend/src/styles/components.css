@@ -760,6 +760,26 @@ textarea:disabled {
   background: var(--run);
 }
 
+.swatch-bit-1 {
+  background: var(--text);
+  border-color: var(--text);
+}
+
+.swatch-bit-0 {
+  background: var(--bg);
+  border-color: var(--border);
+}
+
+.swatch-xor-1 {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.swatch-xor-0 {
+  background: var(--bg);
+  border-color: var(--border);
+}
+
 .grids {
   display: flex;
   flex-direction: column;
@@ -773,46 +793,42 @@ textarea:disabled {
 }
 
 .bitgrid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2px;
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
-.bitgrid button {
-  width: 18px;
-  height: 18px;
-  padding: 0;
-  border: 1px solid var(--border);
-  border-radius: 1px;
-  font-family: var(--font-mono);
-  font-size: 10px;
+.bitgrid rect {
   cursor: pointer;
 }
 
 .bit-0 {
-  background: var(--bg);
-  color: var(--muted);
+  fill: var(--bg);
+  stroke: var(--border);
+  stroke-width: 1;
 }
 
 .bit-1 {
-  background: var(--elev);
-  color: var(--text);
+  fill: var(--text);
+  stroke: var(--text);
+  stroke-width: 1;
 }
 
 .xor-0 {
-  background: var(--bg);
-  color: var(--muted);
+  fill: var(--bg);
+  stroke: var(--border);
+  stroke-width: 1;
 }
 
 .xor-1 {
-  background: var(--accent-bg);
-  border-color: var(--accent);
-  color: var(--accent);
-  font-weight: 700;
+  fill: var(--accent);
+  stroke: var(--accent);
+  stroke-width: 1;
 }
 
 .bit-sel {
-  outline: 2px solid var(--accent);
+  stroke: var(--run);
+  stroke-width: 2;
 }
 
 .bit-info {
