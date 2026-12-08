@@ -20,7 +20,9 @@
 
 - **Artifact:** `build/bin/HashLab.exe`
 - **Size:** `12,695,552` bytes
-- **SHA-256:** `A726636A9659D2CBAEB9F108EF692619AADEF6F1C9B974E21FDEAFA6A0BC00F6`
+- **SHA-256:** `a726636a9659d2cbaeb9f108ef692619aadef6f1c9b974e21fdeafa6a0bc00f6`
+- **Portable archive:** `dist-release/HashLab-1.0.0-windows-amd64.zip` (`5,182,599` bytes)
+- **Archive SHA-256:** `f859ad6b6c0cb6493b1b056d96b92b2c8cb2f02156fdf9d7bb9f31b55e0741ff`
 
 ## Manual Windows GUI smoke test
 
