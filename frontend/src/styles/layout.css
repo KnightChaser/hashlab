@@ -4,6 +4,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 html,
 body,
 #app {
@@ -48,6 +52,16 @@ body {
 .logomark {
   color: var(--accent);
   flex-shrink: 0;
+}
+
+.logomark .logo-on {
+  fill: var(--accent);
+}
+
+.logomark .logo-off {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 1;
 }
 
 .brand-name {
@@ -122,6 +136,11 @@ body {
 
 .icon {
   flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .content {

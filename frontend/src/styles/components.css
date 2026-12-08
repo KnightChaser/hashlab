@@ -88,6 +88,12 @@
   filter: brightness(1.06);
 }
 
+.btn-primary .kbd {
+  color: var(--accent-ink);
+  border-color: currentColor;
+  opacity: 0.75;
+}
+
 .btn-ghost {
   background: transparent;
 }
