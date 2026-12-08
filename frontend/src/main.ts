@@ -2,7 +2,7 @@
 // mounts the shell.
 
 import { api, enableNativeDrop, errorText, on, type Snapshot } from "./api";
-import { toast } from "./components";
+import { mountFeedback, toast } from "./components";
 import type { Ctx, View, ViewId } from "./context";
 import { h } from "./dom";
 import { JobTracker } from "./jobs";
@@ -77,6 +77,7 @@ async function boot(): Promise<void> {
   shell = s;
 
   root.replaceChildren(s.el);
+  mountFeedback(document.body);
   enableNativeDrop();
   s.go("text");
   for (const w of info.warnings ?? []) toast(w, "error");
