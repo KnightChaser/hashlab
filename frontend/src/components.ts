@@ -216,7 +216,7 @@ export function kv(rows: [string, Child][]): HTMLElement {
   return h(
     "dl",
     { class: "kv" },
-    rows.map(([k, v]) => [h("dt", null, k), h("dd", null, v)]),
+    rows.flatMap(([k, v]) => [h("dt", null, k), h("dd", null, v)]),
   );
 }
 
