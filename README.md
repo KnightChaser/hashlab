@@ -13,6 +13,23 @@
 7. **History** — Opt-in local operation log (disabled by default, stored unencrypted in JSON).
 8. **Settings** — Dark/Light/System themes, font and UI scaling, default algorithms, worker count, and history controls.
 
+## Screenshots
+
+### Text Hashing
+![Text hashing workspace](docs/screenshots/01-text.jpg)
+
+### File Hashing
+![File hashing workspace](docs/screenshots/02-files.jpg)
+
+### Avalanche Laboratory
+![Avalanche laboratory workspace](docs/screenshots/05-avalanche.jpg)
+
+### Benchmark
+![Benchmark workspace](docs/screenshots/06-benchmark.jpg)
+
+### Settings
+![Settings workspace](docs/screenshots/08-settings.png)
+
 ## Runtime prerequisite
 
 - **Windows 11 x64** (or Windows 10 x64 with WebView2).
